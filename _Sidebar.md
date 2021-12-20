@@ -4,9 +4,7 @@
 
 [Información ](Contact)
 
-# Header
 
-## Body
 
 ### Footer
 
